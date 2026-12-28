@@ -138,6 +138,7 @@
 | [3903-smallest-stable-index-i](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -232,6 +233,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
