@@ -313,6 +313,7 @@
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0278-first-bad-version](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -434,4 +435,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/shauryamittal3922-cyber/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
